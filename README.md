@@ -41,7 +41,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - uses: Osman19702/elastishot-action@v0.3
+      - uses: Osman19702/elastishot-action@v0.4
 ```
 
 The job summary gets a table of the pages that changed and the elements behind each change, with a link to the full report: a slider, flip, blink and overlay viewer for every page. By default a visual change does not fail the job. Set `fail-on-diff: true` to make it a required check.
@@ -77,7 +77,7 @@ The action collects no data and has no telemetry. It downloads elastishot and Ch
 
 ## Versions
 
-Releases are tagged `vX.Y.Z`, and `v0.3` follows the latest 0.3 release. The 0.3 releases install elastishot 0.3.0 unless the project has its own. Dependabot's `github-actions` updates keep a pinned tag current.
+Releases are tagged `vX.Y.Z`, and `v0.4` follows the latest 0.4 release. The 0.4 releases install elastishot 0.4.0 unless the project has its own; `v0.3` stays on the 0.3 releases and elastishot 0.3.0. Dependabot's `github-actions` updates keep a pinned tag current.
 
 ## Licence
 
